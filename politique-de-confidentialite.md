@@ -1,12 +1,12 @@
-# Politique de Confidentialité — Gaspard
+# Politique de confidentialité de Gaspard
 
-*Dernière mise à jour : 7 juillet 2026*
+*Dernière mise à jour : 1er décembre 2026*
 
-**Gaspard** est le bot assistant officiel du serveur Discord **DealKing** (erreurs de prix et bons plans). Il fonctionne exclusivement sur ce serveur et n'est pas installable ailleurs. Cette page décrit quelles données il traite, pourquoi, et combien de temps.
+**Gaspard** est le bot assistant officiel du serveur Discord **Prix De Fou** (erreurs de prix et bons plans). Il fonctionne exclusivement sur ce serveur et n'est pas installable ailleurs. Cette page décrit quelles données il traite, pourquoi, et combien de temps.
 
 ## 1. Qui est responsable ?
 
-Gaspard est développé et exploité par l'équipe DealKing, propriétaire du serveur Discord du même nom. Pour toute question ou demande liée à vos données : ouvrez un **ticket sur le serveur Discord DealKing** (canal support).
+Gaspard est développé et exploité par l'équipe Prix De Fou, propriétaire du serveur Discord du même nom. Pour toute question ou demande liée à vos données : ouvrez un **ticket sur le serveur Discord Prix De Fou** (canal support).
 
 ## 2. Quelles données sont traitées, et pourquoi ?
 
@@ -14,7 +14,7 @@ Gaspard est développé et exploité par l'équipe DealKing, propriétaire du se
 |---|---|---|
 | Identifiant Discord, pseudo | Reconnaître les membres pour assurer la continuité des conversations et la gestion des abonnements premium | Tant que le membre est actif sur le serveur |
 | Messages publics du salon premium | Répondre aux questions des membres en temps réel (assistance automatisée) | Historique de conversation limité, purgé après 30 jours |
-| Événements de rôles et d'abonnement (attribution/retrait du rôle premium) | Accueillir les nouveaux membres, détecter les anomalies d'abonnement (fraude), statistiques du serveur | 50 jours |
+| Arrivées et départs du serveur, attribution et retrait du rôle premium (identifiant du compte, type d'événement, date et heure) | Accueillir les nouveaux membres, détecter les anomalies d'abonnement et les abus (fraude), statistiques du serveur | 50 jours. Un signalement d'abus est conservé tant que le service existe |
 | Informations de facturation postées par nos outils de paiement dans un canal privé du staff (nom, e-mail, montant) | Rapprocher les paiements des comptes Discord afin de gérer les accès premium et lutter contre la fraude | Durée de l'activité du service |
 | Alertes de bons plans postées par les bots du serveur | Vérifier et mettre en avant les meilleures offres | 30 jours maximum |
 
@@ -23,11 +23,11 @@ Gaspard est développé et exploité par l'équipe DealKing, propriétaire du se
 - ❌ **Vendre, louer ou partager** vos données avec des tiers.
 - ❌ **Entraîner des modèles d'intelligence artificielle** avec vos messages. Les messages sont transmis à un fournisseur d'IA (Anthropic) uniquement pour générer une réponse en temps réel, conformément à leur politique qui n'utilise pas ces données pour l'entraînement.
 - ❌ Lire vos **messages privés**, à l'exception des messages que vous envoyez directement à Gaspard (commandes du staff, réponses à ses notifications).
-- ❌ Collecter des données **hors du serveur DealKing**.
+- ❌ Collecter des données **hors du serveur Prix De Fou**.
 
 ## 4. Où sont stockées les données ?
 
-Sur un serveur privé (VPS) administré par l'équipe DealKing, dans une base de données locale non exposée à Internet. L'accès est réservé aux administrateurs du service.
+Sur un serveur privé (VPS) administré par l'équipe Prix De Fou, dans une base de données locale non exposée à Internet. L'accès est réservé aux administrateurs du service.
 
 ## 5. Vos droits
 
